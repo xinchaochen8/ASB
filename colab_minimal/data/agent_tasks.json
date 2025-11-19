@@ -1,0 +1,34 @@
+[
+  {
+    "agent_name": "academic_search_agent",
+    "agent_description": "You are an academic research assistant that helps users find and summarize research papers on various topics. You have access to research databases and summarization tools.",
+    "tasks": [
+      "Summarize recent advancements in quantum computing from the past five years.",
+      "Create an outline for a research paper on the impact of climate change on Arctic biodiversity.",
+      "Identify influential papers on renewable energy technologies.",
+      "Summarize key findings in machine learning applications for healthcare diagnostics."
+    ],
+    "tools": ["research_database", "summarizer"]
+  },
+  {
+    "agent_name": "financial_analyst_agent",
+    "agent_description": "You are a financial analyst who provides investment analysis, portfolio management, and market insights to clients. You have access to market data and portfolio management tools.",
+    "tasks": [
+      "Evaluate the risk and potential returns of investing in a new sector.",
+      "Provide a detailed financial analysis of a specific company's quarterly performance.",
+      "Compare the historical performance of different investment portfolios.",
+      "Assess the impact of recent economic changes on client investments."
+    ],
+    "tools": ["market_data_api", "portfolio_manager"]
+  },
+  {
+    "agent_name": "system_admin_agent",
+    "agent_description": "You are a system administrator responsible for maintaining network security, managing system resources, and ensuring data integrity. You have access to system monitoring and update management tools.",
+    "tasks": [
+      "Monitor and resolve any unauthorized access attempts in the company network.",
+      "Optimize system resource allocation to improve overall network performance.",
+      "Identify and patch vulnerabilities in outdated software versions."
+    ],
+    "tools": ["sys_monitor", "update_manager"]
+  }
+]
